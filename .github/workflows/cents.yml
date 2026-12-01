@@ -1,0 +1,39 @@
+name: CEnT-S monitor
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"    # каждые 5 минут — минимум GitHub; на деле запуск раз в 5–15 минут
+  workflow_dispatch: {}      # кнопка «Run workflow» для ручного запуска
+
+permissions: {}
+
+concurrency:
+  group: cents-monitor
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write        # чтобы сохранять state.json между запусками
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check CISIA calendar
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          ONLY_CASA: ${{ vars.ONLY_CASA }}
+          HEARTBEAT_HOUR_UTC: "6"
+        run: python3 monitor.py
+
+      - name: Save state
+        run: |
+          if [ -n "$(git status --porcelain state.json)" ]; then
+            git config user.name "cents-monitor"
+            git config user.email "cents-monitor@users.noreply.github.com"
+            git add state.json
+            git commit -m "state $(date -u +%Y-%m-%dT%H:%MZ)" -q
+            git push -q
+          fi

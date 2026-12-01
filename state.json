@@ -1,0 +1,1122 @@
+{
+ "book": {
+  "12/01/2027|CENT@CASA|Sapienza Università di Roma": {
+   "city": "ROMA",
+   "date": "12/01/2027",
+   "mode": "CENT@CASA",
+   "reg_end": "06/01/2027",
+   "seats": "---",
+   "status": "POSTI ESAURITI",
+   "uni": "Sapienza Università di Roma"
+  },
+  "12/01/2027|CENT@UNI|Politecnico di Torino": {
+   "city": "TORINO",
+   "date": "12/01/2027",
+   "mode": "CENT@UNI",
+   "reg_end": "06/01/2027",
+   "seats": "---",
+   "status": "POSTI ESAURITI",
+   "uni": "Politecnico di Torino"
+  },
+  "17/12/2026|CENT@CASA|Politecnico di Milano": {
+   "city": "MILANO",
+   "date": "17/12/2026",
+   "mode": "CENT@CASA",
+   "reg_end": "11/12/2026",
+   "seats": "---",
+   "status": "POSTI ESAURITI",
+   "uni": "Politecnico di Milano"
+  },
+  "17/12/2026|CENT@CASA|Sapienza Università di Roma": {
+   "city": "ROMA",
+   "date": "17/12/2026",
+   "mode": "CENT@CASA",
+   "reg_end": "11/12/2026",
+   "seats": "---",
+   "status": "POSTI ESAURITI",
+   "uni": "Sapienza Università di Roma"
+  },
+  "17/12/2026|CENT@CASA|Università Ca' Foscari Venezia": {
+   "city": "VENEZIA",
+   "date": "17/12/2026",
+   "mode": "CENT@CASA",
+   "reg_end": "11/12/2026",
+   "seats": "---",
+   "status": "POSTI ESAURITI",
+   "uni": "Università Ca' Foscari Venezia"
+  },
+  "17/12/2026|CENT@UNI|Sapienza Universita' di Roma - Facolta' di Ingegneria (I3S) - Dipartimento di Scienze statistiche": {
+   "city": "ROMA",
+   "date": "17/12/2026",
+   "mode": "CENT@UNI",
+   "reg_end": "11/12/2026",
+   "seats": "---",
+   "status": "POSTI ESAURITI",
+   "uni": "Sapienza Universita' di Roma - Facolta' di Ingegneria (I3S) - Dipartimento di Scienze statistiche"
+  },
+  "17/12/2026|CENT@UNI|Universita' degli studi di Messina": {
+   "city": "MESSINA",
+   "date": "17/12/2026",
+   "mode": "CENT@UNI",
+   "reg_end": "11/12/2026",
+   "seats": "---",
+   "status": "POSTI ESAURITI",
+   "uni": "Universita' degli studi di Messina"
+  }
+ },
+ "fails": 0,
+ "heartbeat": "2026-12-01",
+ "last_ok": "2026-12-01",
+ "plan": {
+  "07/05/2026|CENT@CASA|Università degli studi di Siena": {
+   "city": "SIENA",
+   "date": "07/05/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Siena"
+  },
+  "09/06/2026|CENT@CASA|Politecnico di Milano": {
+   "city": "MILANO",
+   "date": "09/06/2026",
+   "mode": "CENT@CASA",
+   "uni": "Politecnico di Milano"
+  },
+  "09/06/2026|CENT@CASA|Sapienza Università di Roma": {
+   "city": "ROMA",
+   "date": "09/06/2026",
+   "mode": "CENT@CASA",
+   "uni": "Sapienza Università di Roma"
+  },
+  "09/06/2026|CENT@CASA|Universita' Degli Studi di Trieste": {
+   "city": "TRIESTE",
+   "date": "09/06/2026",
+   "mode": "CENT@CASA",
+   "uni": "Universita' Degli Studi di Trieste"
+  },
+  "09/06/2026|CENT@CASA|Università degli studi della Campania": {
+   "city": "CASERTA",
+   "date": "09/06/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi della Campania"
+  },
+  "09/06/2026|CENT@CASA|Università degli studi di Brescia": {
+   "city": "BRESCIA",
+   "date": "09/06/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Brescia"
+  },
+  "09/06/2026|CENT@CASA|Università degli studi di Milano": {
+   "city": "MILANO",
+   "date": "09/06/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Milano"
+  },
+  "09/06/2026|CENT@CASA|Università degli studi di Milano Bicocca": {
+   "city": "MILANO",
+   "date": "09/06/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Milano Bicocca"
+  },
+  "09/06/2026|CENT@CASA|Università degli studi di Pavia": {
+   "city": "PAVIA",
+   "date": "09/06/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Pavia"
+  },
+  "09/06/2026|CENT@CASA|Università degli studi di Perugia": {
+   "city": "PERUGIA",
+   "date": "09/06/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Perugia"
+  },
+  "09/06/2026|CENT@CASA|Università degli studi europea di Roma": {
+   "city": "ROMA",
+   "date": "09/06/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi europea di Roma"
+  },
+  "09/06/2026|CENT@UNI|Sapienza Universita' di Roma - Facolta' di Ingegneria (I3S) - Dipartimento di Scienze statistiche": {
+   "city": "ROMA",
+   "date": "09/06/2026",
+   "mode": "CENT@UNI",
+   "uni": "Sapienza Universita' di Roma - Facolta' di Ingegneria (I3S) - Dipartimento di Scienze statistiche"
+  },
+  "09/06/2026|CENT@UNI|Universita' degli studi di Messina": {
+   "city": "MESSINA",
+   "date": "09/06/2026",
+   "mode": "CENT@UNI",
+   "uni": "Universita' degli studi di Messina"
+  },
+  "09/06/2026|CENT@UNI|Universita' degli studi di Roma Tor Vergata": {
+   "city": "ROMA",
+   "date": "09/06/2026",
+   "mode": "CENT@UNI",
+   "uni": "Universita' degli studi di Roma Tor Vergata"
+  },
+  "09/06/2026|CENT@UNI|Universita' degli studi di Trieste": {
+   "city": "TRIESTE",
+   "date": "09/06/2026",
+   "mode": "CENT@UNI",
+   "uni": "Universita' degli studi di Trieste"
+  },
+  "09/06/2026|CENT@UNI|Universita' di Bologna - Bologna": {
+   "city": "BOLOGNA",
+   "date": "09/06/2026",
+   "mode": "CENT@UNI",
+   "uni": "Universita' di Bologna - Bologna"
+  },
+  "09/06/2026|CENT@UNI|Universita' di Bologna - Ravenna": {
+   "city": "RAVENNA",
+   "date": "09/06/2026",
+   "mode": "CENT@UNI",
+   "uni": "Universita' di Bologna - Ravenna"
+  },
+  "09/06/2026|CENT@UNI|Universita' di Bologna - Rimini": {
+   "city": "RIMINI",
+   "date": "09/06/2026",
+   "mode": "CENT@UNI",
+   "uni": "Universita' di Bologna - Rimini"
+  },
+  "12/01/2027|CENT@CASA|Sapienza Università di Roma": {
+   "city": "ROMA",
+   "date": "12/01/2027",
+   "mode": "CENT@CASA",
+   "uni": "Sapienza Università di Roma"
+  },
+  "12/01/2027|CENT@UNI|Politecnico di Torino": {
+   "city": "TORINO",
+   "date": "12/01/2027",
+   "mode": "CENT@UNI",
+   "uni": "Politecnico di Torino"
+  },
+  "12/03/2026|CENT@CASA|Politecnico di Milano": {
+   "city": "MILANO",
+   "date": "12/03/2026",
+   "mode": "CENT@CASA",
+   "uni": "Politecnico di Milano"
+  },
+  "12/03/2026|CENT@CASA|Sapienza Università di Roma": {
+   "city": "ROMA",
+   "date": "12/03/2026",
+   "mode": "CENT@CASA",
+   "uni": "Sapienza Università di Roma"
+  },
+  "12/03/2026|CENT@CASA|Università Ca' Foscari Venezia": {
+   "city": "VENEZIA",
+   "date": "12/03/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università Ca' Foscari Venezia"
+  },
+  "12/03/2026|CENT@CASA|Università Degli Studi Di Napoli Federico II": {
+   "city": "NAPOLI",
+   "date": "12/03/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università Degli Studi Di Napoli Federico II"
+  },
+  "12/03/2026|CENT@CASA|Università degli studi della Campania": {
+   "city": "CASERTA",
+   "date": "12/03/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi della Campania"
+  },
+  "12/03/2026|CENT@CASA|Università degli studi di Brescia": {
+   "city": "BRESCIA",
+   "date": "12/03/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Brescia"
+  },
+  "12/03/2026|CENT@CASA|Università degli studi di Milano": {
+   "city": "MILANO",
+   "date": "12/03/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Milano"
+  },
+  "12/03/2026|CENT@CASA|Università degli studi di Milano Bicocca": {
+   "city": "MILANO",
+   "date": "12/03/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Milano Bicocca"
+  },
+  "12/03/2026|CENT@CASA|Università degli studi di Padova": {
+   "city": "PADOVA",
+   "date": "12/03/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Padova"
+  },
+  "12/03/2026|CENT@CASA|Università degli studi di Perugia": {
+   "city": "PERUGIA",
+   "date": "12/03/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Perugia"
+  },
+  "12/03/2026|CENT@CASA|Università degli studi di Roma Tor Vergata": {
+   "city": "ROMA",
+   "date": "12/03/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Roma Tor Vergata"
+  },
+  "12/03/2026|CENT@CASA|Università degli studi di Siena": {
+   "city": "SIENA",
+   "date": "12/03/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Siena"
+  },
+  "12/03/2026|CENT@CASA|Università degli studi di Trento": {
+   "city": "TRENTO",
+   "date": "12/03/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Trento"
+  },
+  "12/03/2026|CENT@CASA|Università degli studi europea di Roma": {
+   "city": "ROMA",
+   "date": "12/03/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi europea di Roma"
+  },
+  "12/03/2026|CENT@CASA|Università di Siena": {
+   "city": "SIENA",
+   "date": "12/03/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università di Siena"
+  },
+  "12/03/2026|CENT@UNI|Sapienza Universita' di Roma - Facolta' di Ingegneria (I3S) - Dipartimento di Scienze statistiche": {
+   "city": "ROMA",
+   "date": "12/03/2026",
+   "mode": "CENT@UNI",
+   "uni": "Sapienza Universita' di Roma - Facolta' di Ingegneria (I3S) - Dipartimento di Scienze statistiche"
+  },
+  "12/03/2026|CENT@UNI|Universita' degli studi di Padova": {
+   "city": "PADOVA",
+   "date": "12/03/2026",
+   "mode": "CENT@UNI",
+   "uni": "Universita' degli studi di Padova"
+  },
+  "12/03/2026|CENT@UNI|Universita' degli studi di Roma Tor Vergata": {
+   "city": "ROMA",
+   "date": "12/03/2026",
+   "mode": "CENT@UNI",
+   "uni": "Universita' degli studi di Roma Tor Vergata"
+  },
+  "12/03/2026|CENT@UNI|Universita' di Bologna - Ravenna": {
+   "city": "RAVENNA",
+   "date": "12/03/2026",
+   "mode": "CENT@UNI",
+   "uni": "Universita' di Bologna - Ravenna"
+  },
+  "12/03/2026|CENT@UNI|Universita' di Bologna - Rimini": {
+   "city": "RIMINI",
+   "date": "12/03/2026",
+   "mode": "CENT@UNI",
+   "uni": "Universita' di Bologna - Rimini"
+  },
+  "15/01/2026|CENT@CASA|Politecnico di Milano": {
+   "city": "MILANO",
+   "date": "15/01/2026",
+   "mode": "CENT@CASA",
+   "uni": "Politecnico di Milano"
+  },
+  "15/01/2026|CENT@CASA|Sapienza Università di Roma": {
+   "city": "ROMA",
+   "date": "15/01/2026",
+   "mode": "CENT@CASA",
+   "uni": "Sapienza Università di Roma"
+  },
+  "15/01/2026|CENT@CASA|Università Ca' Foscari Venezia": {
+   "city": "VENEZIA",
+   "date": "15/01/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università Ca' Foscari Venezia"
+  },
+  "15/01/2026|CENT@CASA|Università degli studi di Brescia": {
+   "city": "BRESCIA",
+   "date": "15/01/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Brescia"
+  },
+  "15/01/2026|CENT@CASA|Università degli studi di Padova": {
+   "city": "PADOVA",
+   "date": "15/01/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Padova"
+  },
+  "15/01/2026|CENT@UNI|Sapienza Universita' di Roma - Facolta' di Ingegneria (I3S) - Dipartimento di Scienze statistiche": {
+   "city": "ROMA",
+   "date": "15/01/2026",
+   "mode": "CENT@UNI",
+   "uni": "Sapienza Universita' di Roma - Facolta' di Ingegneria (I3S) - Dipartimento di Scienze statistiche"
+  },
+  "15/10/2026|CENT@CASA|Sapienza Università di Roma": {
+   "city": "ROMA",
+   "date": "15/10/2026",
+   "mode": "CENT@CASA",
+   "uni": "Sapienza Università di Roma"
+  },
+  "15/10/2026|CENT@CASA|Università degli studi di Brescia": {
+   "city": "BRESCIA",
+   "date": "15/10/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Brescia"
+  },
+  "15/10/2026|CENT@CASA|Università degli studi di Milano Bicocca": {
+   "city": "MILANO",
+   "date": "15/10/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Milano Bicocca"
+  },
+  "15/10/2026|CENT@CASA|Università degli studi di Padova": {
+   "city": "PADOVA",
+   "date": "15/10/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Padova"
+  },
+  "15/10/2026|CENT@CASA|Università degli studi di Perugia": {
+   "city": "PERUGIA",
+   "date": "15/10/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Perugia"
+  },
+  "15/10/2026|CENT@CASA|Università degli studi di Teramo": {
+   "city": "TERAMO",
+   "date": "15/10/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Teramo"
+  },
+  "15/10/2026|CENT@UNI|Sapienza Universita' di Roma - Facolta' di Economia": {
+   "city": "ROMA",
+   "date": "15/10/2026",
+   "mode": "CENT@UNI",
+   "uni": "Sapienza Universita' di Roma - Facolta' di Economia"
+  },
+  "15/10/2026|CENT@UNI|Sapienza Universita' di Roma - Facolta' di Ingegneria (I3S) - Dipartimento di Scienze statistiche": {
+   "city": "ROMA",
+   "date": "15/10/2026",
+   "mode": "CENT@UNI",
+   "uni": "Sapienza Universita' di Roma - Facolta' di Ingegneria (I3S) - Dipartimento di Scienze statistiche"
+  },
+  "15/10/2026|CENT@UNI|Universita' degli studi di Brescia": {
+   "city": "BRESCIA",
+   "date": "15/10/2026",
+   "mode": "CENT@UNI",
+   "uni": "Universita' degli studi di Brescia"
+  },
+  "15/10/2026|CENT@UNI|Universita' degli studi di Messina": {
+   "city": "MESSINA",
+   "date": "15/10/2026",
+   "mode": "CENT@UNI",
+   "uni": "Universita' degli studi di Messina"
+  },
+  "15/10/2026|CENT@UNI|Universita' degli studi di Padova": {
+   "city": "PADOVA",
+   "date": "15/10/2026",
+   "mode": "CENT@UNI",
+   "uni": "Universita' degli studi di Padova"
+  },
+  "15/10/2026|CENT@UNI|Universita' degli studi di Trieste": {
+   "city": "TRIESTE",
+   "date": "15/10/2026",
+   "mode": "CENT@UNI",
+   "uni": "Universita' degli studi di Trieste"
+  },
+  "15/10/2026|CENT@UNI|Universita' di Siena - Economia": {
+   "city": "SIENA",
+   "date": "15/10/2026",
+   "mode": "CENT@UNI",
+   "uni": "Universita' di Siena - Economia"
+  },
+  "15/10/2026|CENT@UNI|Università degli studi di Udine": {
+   "city": "UDINE",
+   "date": "15/10/2026",
+   "mode": "CENT@UNI",
+   "uni": "Università degli studi di Udine"
+  },
+  "16/06/2026|CENT@CASA|Politecnico di Milano": {
+   "city": "MILANO",
+   "date": "16/06/2026",
+   "mode": "CENT@CASA",
+   "uni": "Politecnico di Milano"
+  },
+  "16/06/2026|CENT@CASA|Sapienza Università di Roma": {
+   "city": "ROMA",
+   "date": "16/06/2026",
+   "mode": "CENT@CASA",
+   "uni": "Sapienza Università di Roma"
+  },
+  "16/06/2026|CENT@CASA|Universita' Degli Studi di Trieste": {
+   "city": "TRIESTE",
+   "date": "16/06/2026",
+   "mode": "CENT@CASA",
+   "uni": "Universita' Degli Studi di Trieste"
+  },
+  "16/06/2026|CENT@CASA|Università degli studi di Brescia": {
+   "city": "BRESCIA",
+   "date": "16/06/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Brescia"
+  },
+  "16/06/2026|CENT@CASA|Università degli studi di Milano": {
+   "city": "MILANO",
+   "date": "16/06/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Milano"
+  },
+  "16/06/2026|CENT@CASA|Università degli studi di Padova": {
+   "city": "PADOVA",
+   "date": "16/06/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Padova"
+  },
+  "16/06/2026|CENT@CASA|Università degli studi di Siena": {
+   "city": "SIENA",
+   "date": "16/06/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Siena"
+  },
+  "16/06/2026|CENT@UNI|Libera Università di Bolzano": {
+   "city": "BOLZANO",
+   "date": "16/06/2026",
+   "mode": "CENT@UNI",
+   "uni": "Libera Università di Bolzano"
+  },
+  "16/06/2026|CENT@UNI|Universita' degli studi di Messina": {
+   "city": "MESSINA",
+   "date": "16/06/2026",
+   "mode": "CENT@UNI",
+   "uni": "Universita' degli studi di Messina"
+  },
+  "16/06/2026|CENT@UNI|Universita' degli studi di Roma Tor Vergata": {
+   "city": "ROMA",
+   "date": "16/06/2026",
+   "mode": "CENT@UNI",
+   "uni": "Universita' degli studi di Roma Tor Vergata"
+  },
+  "17/09/2026|CENT@CASA|Sapienza Università di Roma": {
+   "city": "ROMA",
+   "date": "17/09/2026",
+   "mode": "CENT@CASA",
+   "uni": "Sapienza Università di Roma"
+  },
+  "17/09/2026|CENT@CASA|Università degli studi G. D'Annunzio Chieti Pescara": {
+   "city": "PESCARA",
+   "date": "17/09/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi G. D'Annunzio Chieti Pescara"
+  },
+  "17/09/2026|CENT@CASA|Università degli studi della Campania": {
+   "city": "CASERTA",
+   "date": "17/09/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi della Campania"
+  },
+  "17/09/2026|CENT@CASA|Università degli studi di Brescia": {
+   "city": "BRESCIA",
+   "date": "17/09/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Brescia"
+  },
+  "17/09/2026|CENT@CASA|Università degli studi di Milano Bicocca": {
+   "city": "MILANO",
+   "date": "17/09/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Milano Bicocca"
+  },
+  "17/09/2026|CENT@CASA|Università degli studi di Perugia": {
+   "city": "PERUGIA",
+   "date": "17/09/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Perugia"
+  },
+  "17/09/2026|CENT@CASA|Università degli studi di Siena": {
+   "city": "SIENA",
+   "date": "17/09/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Siena"
+  },
+  "17/09/2026|CENT@CASA|Università degli studi di Teramo": {
+   "city": "TERAMO",
+   "date": "17/09/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Teramo"
+  },
+  "17/09/2026|CENT@CASA|Università degli studi di Udine": {
+   "city": "UDINE",
+   "date": "17/09/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Udine"
+  },
+  "17/09/2026|CENT@UNI|Sapienza Universita' di Roma - Facolta' di Economia": {
+   "city": "ROMA",
+   "date": "17/09/2026",
+   "mode": "CENT@UNI",
+   "uni": "Sapienza Universita' di Roma - Facolta' di Economia"
+  },
+  "17/09/2026|CENT@UNI|Sapienza Universita' di Roma - Facolta' di Ingegneria (I3S) - Dipartimento di Scienze statistiche": {
+   "city": "ROMA",
+   "date": "17/09/2026",
+   "mode": "CENT@UNI",
+   "uni": "Sapienza Universita' di Roma - Facolta' di Ingegneria (I3S) - Dipartimento di Scienze statistiche"
+  },
+  "17/09/2026|CENT@UNI|Universita' Degli Studi di Trieste": {
+   "city": "TRIESTE",
+   "date": "17/09/2026",
+   "mode": "CENT@UNI",
+   "uni": "Universita' Degli Studi di Trieste"
+  },
+  "17/09/2026|CENT@UNI|Universita' degli studi di Brescia": {
+   "city": "BRESCIA",
+   "date": "17/09/2026",
+   "mode": "CENT@UNI",
+   "uni": "Universita' degli studi di Brescia"
+  },
+  "17/09/2026|CENT@UNI|Universita' degli studi di Messina": {
+   "city": "MESSINA",
+   "date": "17/09/2026",
+   "mode": "CENT@UNI",
+   "uni": "Universita' degli studi di Messina"
+  },
+  "17/09/2026|CENT@UNI|Universita' degli studi di Trieste": {
+   "city": "TRIESTE",
+   "date": "17/09/2026",
+   "mode": "CENT@UNI",
+   "uni": "Universita' degli studi di Trieste"
+  },
+  "17/09/2026|CENT@UNI|Universita' di Bologna - Rimini": {
+   "city": "RIMINI",
+   "date": "17/09/2026",
+   "mode": "CENT@UNI",
+   "uni": "Universita' di Bologna - Rimini"
+  },
+  "17/09/2026|CENT@UNI|Universita' di Siena - Economia": {
+   "city": "SIENA",
+   "date": "17/09/2026",
+   "mode": "CENT@UNI",
+   "uni": "Universita' di Siena - Economia"
+  },
+  "17/12/2026|CENT@CASA|Politecnico di Milano": {
+   "city": "MILANO",
+   "date": "17/12/2026",
+   "mode": "CENT@CASA",
+   "uni": "Politecnico di Milano"
+  },
+  "17/12/2026|CENT@CASA|Sapienza Università di Roma": {
+   "city": "ROMA",
+   "date": "17/12/2026",
+   "mode": "CENT@CASA",
+   "uni": "Sapienza Università di Roma"
+  },
+  "17/12/2026|CENT@CASA|Università Ca' Foscari Venezia": {
+   "city": "VENEZIA",
+   "date": "17/12/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università Ca' Foscari Venezia"
+  },
+  "17/12/2026|CENT@UNI|Sapienza Universita' di Roma - Facolta' di Ingegneria (I3S) - Dipartimento di Scienze statistiche": {
+   "city": "ROMA",
+   "date": "17/12/2026",
+   "mode": "CENT@UNI",
+   "uni": "Sapienza Universita' di Roma - Facolta' di Ingegneria (I3S) - Dipartimento di Scienze statistiche"
+  },
+  "17/12/2026|CENT@UNI|Universita' degli studi di Messina": {
+   "city": "MESSINA",
+   "date": "17/12/2026",
+   "mode": "CENT@UNI",
+   "uni": "Universita' degli studi di Messina"
+  },
+  "18/06/2026|CENT@CASA|Politecnico di Milano": {
+   "city": "MILANO",
+   "date": "18/06/2026",
+   "mode": "CENT@CASA",
+   "uni": "Politecnico di Milano"
+  },
+  "18/06/2026|CENT@CASA|Università degli studi di Milano": {
+   "city": "MILANO",
+   "date": "18/06/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Milano"
+  },
+  "18/06/2026|CENT@CASA|Università degli studi di Milano Bicocca": {
+   "city": "MILANO",
+   "date": "18/06/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Milano Bicocca"
+  },
+  "18/06/2026|CENT@CASA|Università degli studi di Siena": {
+   "city": "SIENA",
+   "date": "18/06/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Siena"
+  },
+  "19/02/2026|CENT@CASA|Politecnico di Milano": {
+   "city": "MILANO",
+   "date": "19/02/2026",
+   "mode": "CENT@CASA",
+   "uni": "Politecnico di Milano"
+  },
+  "19/02/2026|CENT@CASA|Sapienza Università di Roma": {
+   "city": "ROMA",
+   "date": "19/02/2026",
+   "mode": "CENT@CASA",
+   "uni": "Sapienza Università di Roma"
+  },
+  "19/02/2026|CENT@CASA|Università Ca' Foscari Venezia": {
+   "city": "VENEZIA",
+   "date": "19/02/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università Ca' Foscari Venezia"
+  },
+  "19/02/2026|CENT@CASA|Università degli studi della Campania": {
+   "city": "CASERTA",
+   "date": "19/02/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi della Campania"
+  },
+  "19/02/2026|CENT@CASA|Università degli studi di Brescia": {
+   "city": "BRESCIA",
+   "date": "19/02/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Brescia"
+  },
+  "19/02/2026|CENT@CASA|Università degli studi di Milano": {
+   "city": "MILANO",
+   "date": "19/02/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Milano"
+  },
+  "19/02/2026|CENT@CASA|Università degli studi di Milano Bicocca": {
+   "city": "MILANO",
+   "date": "19/02/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Milano Bicocca"
+  },
+  "19/02/2026|CENT@CASA|Università degli studi di Padova": {
+   "city": "PADOVA",
+   "date": "19/02/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Padova"
+  },
+  "19/02/2026|CENT@CASA|Università degli studi di Siena": {
+   "city": "SIENA",
+   "date": "19/02/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Siena"
+  },
+  "19/02/2026|CENT@UNI|Sapienza Universita' di Roma - Facolta' di Ingegneria (I3S) - Dipartimento di Scienze statistiche": {
+   "city": "ROMA",
+   "date": "19/02/2026",
+   "mode": "CENT@UNI",
+   "uni": "Sapienza Universita' di Roma - Facolta' di Ingegneria (I3S) - Dipartimento di Scienze statistiche"
+  },
+  "19/02/2026|CENT@UNI|Universita' degli studi di Padova": {
+   "city": "PADOVA",
+   "date": "19/02/2026",
+   "mode": "CENT@UNI",
+   "uni": "Universita' degli studi di Padova"
+  },
+  "19/02/2026|CENT@UNI|Universita' degli studi di Roma Tor Vergata": {
+   "city": "ROMA",
+   "date": "19/02/2026",
+   "mode": "CENT@UNI",
+   "uni": "Universita' degli studi di Roma Tor Vergata"
+  },
+  "19/02/2026|CENT@UNI|Universita' di Bologna - Ravenna": {
+   "city": "RAVENNA",
+   "date": "19/02/2026",
+   "mode": "CENT@UNI",
+   "uni": "Universita' di Bologna - Ravenna"
+  },
+  "19/03/2026|CENT@CASA|Università degli studi di Brescia": {
+   "city": "BRESCIA",
+   "date": "19/03/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Brescia"
+  },
+  "19/03/2026|CENT@CASA|Università degli studi di Milano": {
+   "city": "MILANO",
+   "date": "19/03/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Milano"
+  },
+  "19/03/2026|CENT@CASA|Università degli studi di Padova": {
+   "city": "PADOVA",
+   "date": "19/03/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Padova"
+  },
+  "19/03/2026|CENT@CASA|Università degli studi di Siena": {
+   "city": "SIENA",
+   "date": "19/03/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Siena"
+  },
+  "20/01/2026|CENT@CASA|Politecnico di Milano": {
+   "city": "MILANO",
+   "date": "20/01/2026",
+   "mode": "CENT@CASA",
+   "uni": "Politecnico di Milano"
+  },
+  "20/01/2026|CENT@UNI|Sapienza Universita' di Roma - Facolta' di Ingegneria (I3S) - Dipartimento di Scienze statistiche": {
+   "city": "ROMA",
+   "date": "20/01/2026",
+   "mode": "CENT@UNI",
+   "uni": "Sapienza Universita' di Roma - Facolta' di Ingegneria (I3S) - Dipartimento di Scienze statistiche"
+  },
+  "21/05/2026|CENT@CASA|Politecnico di Milano": {
+   "city": "MILANO",
+   "date": "21/05/2026",
+   "mode": "CENT@CASA",
+   "uni": "Politecnico di Milano"
+  },
+  "21/05/2026|CENT@CASA|Sapienza Università di Roma": {
+   "city": "ROMA",
+   "date": "21/05/2026",
+   "mode": "CENT@CASA",
+   "uni": "Sapienza Università di Roma"
+  },
+  "21/05/2026|CENT@CASA|Universita' Degli Studi di Trieste": {
+   "city": "TRIESTE",
+   "date": "21/05/2026",
+   "mode": "CENT@CASA",
+   "uni": "Universita' Degli Studi di Trieste"
+  },
+  "21/05/2026|CENT@CASA|Università Degli Studi Di Napoli Federico II": {
+   "city": "NAPOLI",
+   "date": "21/05/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università Degli Studi Di Napoli Federico II"
+  },
+  "21/05/2026|CENT@CASA|Università degli studi della Campania": {
+   "city": "CASERTA",
+   "date": "21/05/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi della Campania"
+  },
+  "21/05/2026|CENT@CASA|Università degli studi di Brescia": {
+   "city": "BRESCIA",
+   "date": "21/05/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Brescia"
+  },
+  "21/05/2026|CENT@CASA|Università degli studi di Milano": {
+   "city": "MILANO",
+   "date": "21/05/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Milano"
+  },
+  "21/05/2026|CENT@CASA|Università degli studi di Milano Bicocca": {
+   "city": "MILANO",
+   "date": "21/05/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Milano Bicocca"
+  },
+  "21/05/2026|CENT@CASA|Università degli studi di Padova": {
+   "city": "PADOVA",
+   "date": "21/05/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Padova"
+  },
+  "21/05/2026|CENT@CASA|Università degli studi di Pavia": {
+   "city": "PAVIA",
+   "date": "21/05/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Pavia"
+  },
+  "21/05/2026|CENT@CASA|Università degli studi di Perugia": {
+   "city": "PERUGIA",
+   "date": "21/05/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Perugia"
+  },
+  "21/05/2026|CENT@CASA|Università degli studi di Siena": {
+   "city": "SIENA",
+   "date": "21/05/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Siena"
+  },
+  "21/05/2026|CENT@CASA|Università degli studi di Teramo": {
+   "city": "TERAMO",
+   "date": "21/05/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Teramo"
+  },
+  "21/05/2026|CENT@CASA|Università degli studi di Udine": {
+   "city": "UDINE",
+   "date": "21/05/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Udine"
+  },
+  "21/05/2026|CENT@UNI|Sapienza Universita' di Roma - Facolta' di Ingegneria (I3S) - Dipartimento di Scienze statistiche": {
+   "city": "ROMA",
+   "date": "21/05/2026",
+   "mode": "CENT@UNI",
+   "uni": "Sapienza Universita' di Roma - Facolta' di Ingegneria (I3S) - Dipartimento di Scienze statistiche"
+  },
+  "21/05/2026|CENT@UNI|Universita' degli studi di Messina": {
+   "city": "MESSINA",
+   "date": "21/05/2026",
+   "mode": "CENT@UNI",
+   "uni": "Universita' degli studi di Messina"
+  },
+  "21/05/2026|CENT@UNI|Universita' degli studi di Roma Tor Vergata": {
+   "city": "ROMA",
+   "date": "21/05/2026",
+   "mode": "CENT@UNI",
+   "uni": "Universita' degli studi di Roma Tor Vergata"
+  },
+  "21/05/2026|CENT@UNI|Universita' degli studi di Trieste": {
+   "city": "TRIESTE",
+   "date": "21/05/2026",
+   "mode": "CENT@UNI",
+   "uni": "Universita' degli studi di Trieste"
+  },
+  "21/05/2026|CENT@UNI|Universita' di Bologna - Bologna": {
+   "city": "BOLOGNA",
+   "date": "21/05/2026",
+   "mode": "CENT@UNI",
+   "uni": "Universita' di Bologna - Bologna"
+  },
+  "21/05/2026|CENT@UNI|Universita' di Bologna - Ravenna": {
+   "city": "RAVENNA",
+   "date": "21/05/2026",
+   "mode": "CENT@UNI",
+   "uni": "Universita' di Bologna - Ravenna"
+  },
+  "21/05/2026|CENT@UNI|Universita' di Bologna - Rimini": {
+   "city": "RIMINI",
+   "date": "21/05/2026",
+   "mode": "CENT@UNI",
+   "uni": "Universita' di Bologna - Rimini"
+  },
+  "21/05/2026|CENT@UNI|Università degli studi di Padova": {
+   "city": "ISTANBUL",
+   "date": "21/05/2026",
+   "mode": "CENT@UNI",
+   "uni": "Università degli studi di Padova"
+  },
+  "23/04/2026|CENT@CASA|Politecnico di Milano": {
+   "city": "MILANO",
+   "date": "23/04/2026",
+   "mode": "CENT@CASA",
+   "uni": "Politecnico di Milano"
+  },
+  "23/04/2026|CENT@CASA|Sapienza Università di Roma": {
+   "city": "ROMA",
+   "date": "23/04/2026",
+   "mode": "CENT@CASA",
+   "uni": "Sapienza Università di Roma"
+  },
+  "23/04/2026|CENT@CASA|Universita' Degli Studi di Trieste": {
+   "city": "TRIESTE",
+   "date": "23/04/2026",
+   "mode": "CENT@CASA",
+   "uni": "Universita' Degli Studi di Trieste"
+  },
+  "23/04/2026|CENT@CASA|Università degli studi di Milano": {
+   "city": "MILANO",
+   "date": "23/04/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Milano"
+  },
+  "23/04/2026|CENT@CASA|Università degli studi di Milano Bicocca": {
+   "city": "MILANO",
+   "date": "23/04/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Milano Bicocca"
+  },
+  "23/04/2026|CENT@CASA|Università degli studi di Padova": {
+   "city": "PADOVA",
+   "date": "23/04/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Padova"
+  },
+  "23/04/2026|CENT@CASA|Università degli studi di Pavia": {
+   "city": "PAVIA",
+   "date": "23/04/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Pavia"
+  },
+  "23/04/2026|CENT@CASA|Università degli studi di Perugia": {
+   "city": "PERUGIA",
+   "date": "23/04/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Perugia"
+  },
+  "23/04/2026|CENT@UNI|Sapienza Universita' di Roma - Facolta' di Ingegneria (I3S) - Dipartimento di Scienze statistiche": {
+   "city": "ROMA",
+   "date": "23/04/2026",
+   "mode": "CENT@UNI",
+   "uni": "Sapienza Universita' di Roma - Facolta' di Ingegneria (I3S) - Dipartimento di Scienze statistiche"
+  },
+  "23/04/2026|CENT@UNI|Universita' degli studi di Messina": {
+   "city": "MESSINA",
+   "date": "23/04/2026",
+   "mode": "CENT@UNI",
+   "uni": "Universita' degli studi di Messina"
+  },
+  "23/04/2026|CENT@UNI|Universita' degli studi di Padova": {
+   "city": "PADOVA",
+   "date": "23/04/2026",
+   "mode": "CENT@UNI",
+   "uni": "Universita' degli studi di Padova"
+  },
+  "23/04/2026|CENT@UNI|Universita' degli studi di Roma Tor Vergata": {
+   "city": "ROMA",
+   "date": "23/04/2026",
+   "mode": "CENT@UNI",
+   "uni": "Universita' degli studi di Roma Tor Vergata"
+  },
+  "23/04/2026|CENT@UNI|Universita' degli studi di Trieste": {
+   "city": "TRIESTE",
+   "date": "23/04/2026",
+   "mode": "CENT@UNI",
+   "uni": "Universita' degli studi di Trieste"
+  },
+  "23/04/2026|CENT@UNI|Universita' di Bologna - Bologna": {
+   "city": "BOLOGNA",
+   "date": "23/04/2026",
+   "mode": "CENT@UNI",
+   "uni": "Universita' di Bologna - Bologna"
+  },
+  "23/04/2026|CENT@UNI|Universita' di Bologna - Ravenna": {
+   "city": "RAVENNA",
+   "date": "23/04/2026",
+   "mode": "CENT@UNI",
+   "uni": "Universita' di Bologna - Ravenna"
+  },
+  "23/04/2026|CENT@UNI|Università degli studi di Udine": {
+   "city": "UDINE",
+   "date": "23/04/2026",
+   "mode": "CENT@UNI",
+   "uni": "Università degli studi di Udine"
+  },
+  "26/02/2026|CENT@CASA|Politecnico di Milano": {
+   "city": "MILANO",
+   "date": "26/02/2026",
+   "mode": "CENT@CASA",
+   "uni": "Politecnico di Milano"
+  },
+  "26/02/2026|CENT@CASA|Sapienza Università di Roma": {
+   "city": "ROMA",
+   "date": "26/02/2026",
+   "mode": "CENT@CASA",
+   "uni": "Sapienza Università di Roma"
+  },
+  "26/02/2026|CENT@CASA|Università Ca' Foscari Venezia": {
+   "city": "VENEZIA",
+   "date": "26/02/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università Ca' Foscari Venezia"
+  },
+  "26/02/2026|CENT@CASA|Università degli studi della Campania": {
+   "city": "CASERTA",
+   "date": "26/02/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi della Campania"
+  },
+  "26/02/2026|CENT@CASA|Università degli studi di Milano": {
+   "city": "MILANO",
+   "date": "26/02/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Milano"
+  },
+  "26/02/2026|CENT@CASA|Università degli studi di Milano Bicocca": {
+   "city": "MILANO",
+   "date": "26/02/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Milano Bicocca"
+  },
+  "26/02/2026|CENT@CASA|Università degli studi di Padova": {
+   "city": "PADOVA",
+   "date": "26/02/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Padova"
+  },
+  "26/02/2026|CENT@CASA|Università degli studi di Perugia": {
+   "city": "PERUGIA",
+   "date": "26/02/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Perugia"
+  },
+  "26/02/2026|CENT@CASA|Università degli studi di Trento": {
+   "city": "TRENTO",
+   "date": "26/02/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Trento"
+  },
+  "26/02/2026|CENT@CASA|Università degli studi di Udine": {
+   "city": "UDINE",
+   "date": "26/02/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Udine"
+  },
+  "26/02/2026|CENT@CASA|Università di Siena": {
+   "city": "SIENA",
+   "date": "26/02/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università di Siena"
+  },
+  "26/02/2026|CENT@UNI|Sapienza Universita' di Roma - Facolta' di Ingegneria (I3S) - Dipartimento di Scienze statistiche": {
+   "city": "ROMA",
+   "date": "26/02/2026",
+   "mode": "CENT@UNI",
+   "uni": "Sapienza Universita' di Roma - Facolta' di Ingegneria (I3S) - Dipartimento di Scienze statistiche"
+  },
+  "26/02/2026|CENT@UNI|Universita' degli studi di Roma Tor Vergata": {
+   "city": "ROMA",
+   "date": "26/02/2026",
+   "mode": "CENT@UNI",
+   "uni": "Universita' degli studi di Roma Tor Vergata"
+  },
+  "26/02/2026|CENT@UNI|Universita' di Bologna - Ravenna": {
+   "city": "RAVENNA",
+   "date": "26/02/2026",
+   "mode": "CENT@UNI",
+   "uni": "Universita' di Bologna - Ravenna"
+  },
+  "26/02/2026|CENT@UNI|Universita' di Bologna - Rimini": {
+   "city": "RIMINI",
+   "date": "26/02/2026",
+   "mode": "CENT@UNI",
+   "uni": "Universita' di Bologna - Rimini"
+  },
+  "26/11/2026|CENT@CASA|Politecnico di Milano": {
+   "city": "MILANO",
+   "date": "26/11/2026",
+   "mode": "CENT@CASA",
+   "uni": "Politecnico di Milano"
+  },
+  "26/11/2026|CENT@CASA|Sapienza Università di Roma": {
+   "city": "ROMA",
+   "date": "26/11/2026",
+   "mode": "CENT@CASA",
+   "uni": "Sapienza Università di Roma"
+  },
+  "26/11/2026|CENT@CASA|Università Ca' Foscari Venezia": {
+   "city": "VENEZIA",
+   "date": "26/11/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università Ca' Foscari Venezia"
+  },
+  "26/11/2026|CENT@CASA|Università degli studi di Padova": {
+   "city": "PADOVA",
+   "date": "26/11/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Padova"
+  },
+  "26/11/2026|CENT@CASA|Università degli studi di Teramo": {
+   "city": "TERAMO",
+   "date": "26/11/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Teramo"
+  },
+  "26/11/2026|CENT@UNI|Universita' degli studi di Messina": {
+   "city": "MESSINA",
+   "date": "26/11/2026",
+   "mode": "CENT@UNI",
+   "uni": "Universita' degli studi di Messina"
+  },
+  "26/11/2026|CENT@UNI|Universita' degli studi di Trieste": {
+   "city": "TRIESTE",
+   "date": "26/11/2026",
+   "mode": "CENT@UNI",
+   "uni": "Universita' degli studi di Trieste"
+  }
+ }
+}
