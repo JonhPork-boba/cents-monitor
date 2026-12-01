@@ -214,5 +214,29 @@ def _save(state):
         json.dump(state, f, ensure_ascii=False, indent=1, sort_keys=True)
 
 
+def loop(minutes, every):
+    """Проверять каждые `every` секунд в течение `minutes` минут (один долгий запуск в GitHub Actions)."""
+    import time
+    end = time.monotonic() + minutes * 60
+    n = 0
+    while True:
+        n += 1
+        try:
+            main()
+        except Exception as e:  # одна неудачная проверка не должна ронять весь цикл
+            print(f"проверка #{n} упала: {type(e).__name__}")
+        if time.monotonic() + every > end:
+            break
+        time.sleep(every)
+    print(f"цикл завершён: {n} проверок")
+    return 0
+
+
 if __name__ == "__main__":
+    # python3 monitor.py                       — одна проверка
+    # python3 monitor.py --loop 340 --every 180 — проверка каждые 3 мин в течение 340 мин
+    if "--loop" in sys.argv:
+        a = sys.argv
+        sys.exit(loop(float(a[a.index("--loop") + 1]),
+                      int(a[a.index("--every") + 1]) if "--every" in a else 180))
     sys.exit(main())

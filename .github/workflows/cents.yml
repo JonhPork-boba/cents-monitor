@@ -1,34 +1,47 @@
 name: CEnT-S monitor
 
+# Схема: один запуск работает ~5ч40м и проверяет CISIA каждые 3 минуты,
+# в конце сам запускает следующий (непрерывная цепочка).
+# Расписание раз в час — страховка, если цепочка оборвётся (GitHub не гарантирует частые cron).
 on:
   schedule:
-    - cron: "*/5 * * * *"    # каждые 5 минут — минимум GitHub; на деле запуск раз в 5–15 минут
-  workflow_dispatch: {}      # кнопка «Run workflow» для ручного запуска
+    - cron: "17 * * * *"
+  workflow_dispatch:
+    inputs:
+      loop_minutes:
+        description: "Сколько минут крутить цикл (по умолчанию 340)"
+        required: false
+        default: "340"
 
 permissions: {}
 
 concurrency:
   group: cents-monitor
-  cancel-in-progress: false
+  cancel-in-progress: false   # идущий цикл не прерываем; новый запуск ждёт в очереди
 
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 355
     permissions:
-      contents: write        # чтобы сохранять state.json между запусками
+      contents: write          # сохранять state.json
+      actions: write           # запускать следующий цикл
     steps:
       - uses: actions/checkout@v4
 
-      - name: Check CISIA calendar
+      - name: Check CISIA calendar every 3 minutes
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           ONLY_CASA: ${{ vars.ONLY_CASA }}
           HEARTBEAT_HOUR_UTC: "6"
-        run: python3 monitor.py
+          LOOP_MINUTES: ${{ inputs.loop_minutes || '340' }}
+        run: |
+          case "$LOOP_MINUTES" in ''|*[!0-9]*) LOOP_MINUTES=340;; esac
+          python3 monitor.py --loop "$LOOP_MINUTES" --every 180
 
       - name: Save state
+        if: always()
         run: |
           if [ -n "$(git status --porcelain state.json)" ]; then
             git config user.name "cents-monitor"
@@ -37,3 +50,9 @@ jobs:
             git commit -m "state $(date -u +%Y-%m-%dT%H:%MZ)" -q
             git push -q
           fi
+
+      - name: Start next cycle
+        if: ${{ !cancelled() }}   # отменил запуск вручную — цепочка останавливается
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run cents.yml -R "${{ github.repository }}" --ref main
