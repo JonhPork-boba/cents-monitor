@@ -10,12 +10,12 @@
    "uni": "Sapienza Università di Roma"
   },
   "12/01/2027|CENT@UNI|Politecnico di Torino": {
-   "city": "TORINO",
+   "city": "TASHKENT",
    "date": "12/01/2027",
    "mode": "CENT@UNI",
    "reg_end": "06/01/2027",
-   "seats": "---",
-   "status": "POSTI ESAURITI",
+   "seats": "19",
+   "status": "POSTI DISPONIBILI",
    "uni": "Politecnico di Torino"
   },
   "17/12/2026|CENT@CASA|Politecnico di Milano": {
@@ -68,8 +68,8 @@
    "date": "17/12/2026",
    "mode": "CENT@UNI",
    "reg_end": "11/12/2026",
-   "seats": "---",
-   "status": "POSTI ESAURITI",
+   "seats": "2",
+   "status": "POSTI DISPONIBILI",
    "uni": "Universita' degli studi di Messina"
   }
  },
@@ -192,7 +192,7 @@
    "uni": "Sapienza Università di Roma"
   },
   "12/01/2027|CENT@UNI|Politecnico di Torino": {
-   "city": "TORINO",
+   "city": "TASHKENT",
    "date": "12/01/2027",
    "mode": "CENT@UNI",
    "uni": "Politecnico di Torino"
