@@ -45,6 +45,15 @@
    "status": "POSTI ESAURITI",
    "uni": "Università Ca' Foscari Venezia"
   },
+  "17/12/2026|CENT@CASA|Università degli studi di Padova": {
+   "city": "PADOVA",
+   "date": "17/12/2026",
+   "mode": "CENT@CASA",
+   "reg_end": "11/12/2026",
+   "seats": "---",
+   "status": "POSTI ESAURITI",
+   "uni": "Università degli studi di Padova"
+  },
   "17/12/2026|CENT@UNI|Sapienza Universita' di Roma - Facolta' di Ingegneria (I3S) - Dipartimento di Scienze statistiche": {
    "city": "ROMA",
    "date": "17/12/2026",
@@ -607,6 +616,12 @@
    "date": "17/12/2026",
    "mode": "CENT@CASA",
    "uni": "Università Ca' Foscari Venezia"
+  },
+  "17/12/2026|CENT@CASA|Università degli studi di Padova": {
+   "city": "PADOVA",
+   "date": "17/12/2026",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Padova"
   },
   "17/12/2026|CENT@UNI|Sapienza Universita' di Roma - Facolta' di Ingegneria (I3S) - Dipartimento di Scienze statistiche": {
    "city": "ROMA",
