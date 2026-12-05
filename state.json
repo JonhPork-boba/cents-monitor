@@ -14,7 +14,7 @@
    "date": "12/01/2027",
    "mode": "CENT@UNI",
    "reg_end": "06/01/2027",
-   "seats": "9",
+   "seats": "7",
    "status": "POSTI DISPONIBILI",
    "uni": "Politecnico di Torino"
   },
@@ -74,7 +74,7 @@
   }
  },
  "fails": 0,
- "heartbeat": "2026-12-04",
+ "heartbeat": "2026-12-05",
  "last_ok": "2026-12-05",
  "plan": {
   "07/05/2026|CENT@CASA|Università degli studi di Siena": {
