@@ -14,8 +14,8 @@
    "date": "12/01/2027",
    "mode": "CENT@UNI",
    "reg_end": "06/01/2027",
-   "seats": "7",
-   "status": "POSTI DISPONIBILI",
+   "seats": "---",
+   "status": "POSTI ESAURITI",
    "uni": "Politecnico di Torino"
   },
   "17/12/2026|CENT@CASA|Politecnico di Milano": {
@@ -68,7 +68,7 @@
    "date": "17/12/2026",
    "mode": "CENT@UNI",
    "reg_end": "11/12/2026",
-   "seats": "4",
+   "seats": "2",
    "status": "POSTI DISPONIBILI",
    "uni": "Universita' degli studi di Messina"
   }
