@@ -14,7 +14,7 @@
    "date": "12/01/2027",
    "mode": "CENT@UNI",
    "reg_end": "06/01/2027",
-   "seats": "19",
+   "seats": "9",
    "status": "POSTI DISPONIBILI",
    "uni": "Politecnico di Torino"
   },
@@ -68,14 +68,14 @@
    "date": "17/12/2026",
    "mode": "CENT@UNI",
    "reg_end": "11/12/2026",
-   "seats": "2",
+   "seats": "4",
    "status": "POSTI DISPONIBILI",
    "uni": "Universita' degli studi di Messina"
   }
  },
  "fails": 0,
  "heartbeat": "2026-12-04",
- "last_ok": "2026-12-04",
+ "last_ok": "2026-12-05",
  "plan": {
   "07/05/2026|CENT@CASA|Università degli studi di Siena": {
    "city": "SIENA",
