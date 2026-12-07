@@ -68,13 +68,13 @@
    "date": "17/12/2026",
    "mode": "CENT@UNI",
    "reg_end": "11/12/2026",
-   "seats": "---",
-   "status": "POSTI ESAURITI",
+   "seats": "1",
+   "status": "POSTI DISPONIBILI",
    "uni": "Universita' degli studi di Messina"
   }
  },
  "fails": 0,
- "heartbeat": "2026-12-06",
+ "heartbeat": "2026-12-07",
  "last_ok": "2026-12-07",
  "plan": {
   "07/05/2026|CENT@CASA|Università degli studi di Siena": {
