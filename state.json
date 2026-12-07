@@ -68,8 +68,8 @@
    "date": "17/12/2026",
    "mode": "CENT@UNI",
    "reg_end": "11/12/2026",
-   "seats": "1",
-   "status": "POSTI DISPONIBILI",
+   "seats": "---",
+   "status": "POSTI ESAURITI",
    "uni": "Universita' degli studi di Messina"
   }
  },
