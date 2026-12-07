@@ -30,6 +30,7 @@ import urllib.request
 from datetime import datetime, date, timezone
 
 URL_BOOK = "https://testcisia.it/calendario.php?tolc=cents&lingua=inglese"
+URL_LOGIN = "https://testcisia.it/studenti_tolc/login_sso.php"  # вход в кабинет для брони
 URL_PLAN = "https://testcisia.it/calendario.php?tolc=cents&lingua=inglese&date=tutte"
 HERE = os.path.dirname(os.path.abspath(__file__))
 STATE = os.environ.get("STATE_FILE", os.path.join(HERE, "state.json"))
@@ -179,7 +180,7 @@ def main():
         msgs.append("📅 CEnT-S: в календаре появились новые даты (запись может открыться позже)\n"
                     + "\n".join(line(r) for r in sorted(new_plan, key=lambda r: _d(r["date"]))))
     if msgs:
-        send("\n\n".join(msgs) + f"\n\nЗапись: {URL_BOOK}\nВсе даты: {URL_PLAN}")
+        send("\n\n".join(msgs) + f"\n\n👉 Бронь: {URL_LOGIN}\nКалендарь: {URL_BOOK}\nВсе даты: {URL_PLAN}")
 
     if first_run:
         send("✅ Монитор CEnT-S запущен. Сейчас: "
@@ -234,9 +235,9 @@ def loop(minutes, every):
 
 if __name__ == "__main__":
     # python3 monitor.py                       — одна проверка
-    # python3 monitor.py --loop 340 --every 180 — проверка каждые 3 мин в течение 340 мин
+    # python3 monitor.py --loop 340 --every 60  — проверка каждую минуту в течение 340 мин
     if "--loop" in sys.argv:
         a = sys.argv
         sys.exit(loop(float(a[a.index("--loop") + 1]),
-                      int(a[a.index("--every") + 1]) if "--every" in a else 180))
+                      int(a[a.index("--every") + 1]) if "--every" in a else 60))
     sys.exit(main())

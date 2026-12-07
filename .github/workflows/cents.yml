@@ -1,6 +1,6 @@
 name: CEnT-S monitor
 
-# Схема: один запуск работает ~5ч40м и проверяет CISIA каждые 3 минуты,
+# Схема: один запуск работает ~5ч40м и проверяет CISIA каждую минуту,
 # в конце сам запускает следующий (непрерывная цепочка).
 # Расписание раз в час — страховка, если цепочка оборвётся (GitHub не гарантирует частые cron).
 on:
@@ -29,7 +29,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Check CISIA calendar every 3 minutes
+      - name: Check CISIA calendar every minute
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -38,7 +38,7 @@ jobs:
           LOOP_MINUTES: ${{ inputs.loop_minutes || '340' }}
         run: |
           case "$LOOP_MINUTES" in ''|*[!0-9]*) LOOP_MINUTES=340;; esac
-          python3 monitor.py --loop "$LOOP_MINUTES" --every 180
+          python3 monitor.py --loop "$LOOP_MINUTES" --every 60
 
       - name: Save state
         if: always()
