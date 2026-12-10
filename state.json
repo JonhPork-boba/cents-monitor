@@ -18,13 +18,22 @@
    "status": "POSTI ESAURITI",
    "uni": "Politecnico di Torino"
   },
+  "12/01/2027|CENT@UNI|Universita' Degli Studi di Trieste": {
+   "city": "TRIESTE",
+   "date": "12/01/2027",
+   "mode": "CENT@UNI",
+   "reg_end": "06/01/2027",
+   "seats": "---",
+   "status": "ISCRIZIONI CHIUSE",
+   "uni": "Universita' Degli Studi di Trieste"
+  },
   "17/12/2026|CENT@CASA|Politecnico di Milano": {
    "city": "MILANO",
    "date": "17/12/2026",
    "mode": "CENT@CASA",
    "reg_end": "11/12/2026",
    "seats": "---",
-   "status": "ISCRIZIONI CHIUSE",
+   "status": "POSTI ESAURITI",
    "uni": "Politecnico di Milano"
   },
   "17/12/2026|CENT@CASA|Sapienza Università di Roma": {
@@ -196,6 +205,12 @@
    "date": "12/01/2027",
    "mode": "CENT@UNI",
    "uni": "Politecnico di Torino"
+  },
+  "12/01/2027|CENT@UNI|Universita' Degli Studi di Trieste": {
+   "city": "TRIESTE",
+   "date": "12/01/2027",
+   "mode": "CENT@UNI",
+   "uni": "Universita' Degli Studi di Trieste"
   },
   "12/03/2026|CENT@CASA|Politecnico di Milano": {
    "city": "MILANO",
