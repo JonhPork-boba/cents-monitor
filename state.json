@@ -32,8 +32,8 @@
    "date": "17/12/2026",
    "mode": "CENT@CASA",
    "reg_end": "11/12/2026",
-   "seats": "---",
-   "status": "POSTI ESAURITI",
+   "seats": "0",
+   "status": "ISCRIZIONI CONCLUSE",
    "uni": "Politecnico di Milano"
   },
   "17/12/2026|CENT@CASA|Sapienza Università di Roma": {
@@ -41,8 +41,8 @@
    "date": "17/12/2026",
    "mode": "CENT@CASA",
    "reg_end": "11/12/2026",
-   "seats": "---",
-   "status": "POSTI ESAURITI",
+   "seats": "0",
+   "status": "ISCRIZIONI CONCLUSE",
    "uni": "Sapienza Università di Roma"
   },
   "17/12/2026|CENT@CASA|Università Ca' Foscari Venezia": {
@@ -50,8 +50,8 @@
    "date": "17/12/2026",
    "mode": "CENT@CASA",
    "reg_end": "11/12/2026",
-   "seats": "---",
-   "status": "POSTI ESAURITI",
+   "seats": "0",
+   "status": "ISCRIZIONI CONCLUSE",
    "uni": "Università Ca' Foscari Venezia"
   },
   "17/12/2026|CENT@CASA|Università degli studi di Padova": {
@@ -59,8 +59,8 @@
    "date": "17/12/2026",
    "mode": "CENT@CASA",
    "reg_end": "11/12/2026",
-   "seats": "---",
-   "status": "POSTI ESAURITI",
+   "seats": "0",
+   "status": "ISCRIZIONI CONCLUSE",
    "uni": "Università degli studi di Padova"
   },
   "17/12/2026|CENT@UNI|Sapienza Universita' di Roma - Facolta' di Ingegneria (I3S) - Dipartimento di Scienze statistiche": {
@@ -68,8 +68,8 @@
    "date": "17/12/2026",
    "mode": "CENT@UNI",
    "reg_end": "11/12/2026",
-   "seats": "---",
-   "status": "POSTI ESAURITI",
+   "seats": "0",
+   "status": "ISCRIZIONI CONCLUSE",
    "uni": "Sapienza Universita' di Roma - Facolta' di Ingegneria (I3S) - Dipartimento di Scienze statistiche"
   },
   "17/12/2026|CENT@UNI|Universita' degli studi di Messina": {
@@ -77,8 +77,8 @@
    "date": "17/12/2026",
    "mode": "CENT@UNI",
    "reg_end": "11/12/2026",
-   "seats": "---",
-   "status": "POSTI ESAURITI",
+   "seats": "0",
+   "status": "ISCRIZIONI CONCLUSE",
    "uni": "Universita' degli studi di Messina"
   }
  },
