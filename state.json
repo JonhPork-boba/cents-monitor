@@ -24,7 +24,7 @@
    "mode": "CENT@UNI",
    "reg_end": "06/01/2027",
    "seats": "---",
-   "status": "ISCRIZIONI CHIUSE",
+   "status": "POSTI ESAURITI",
    "uni": "Universita' Degli Studi di Trieste"
   },
   "17/12/2026|CENT@CASA|Politecnico di Milano": {
@@ -201,7 +201,7 @@
    "uni": "Sapienza Università di Roma"
   },
   "12/01/2027|CENT@UNI|Politecnico di Torino": {
-   "city": "TASHKENT",
+   "city": "TORINO",
    "date": "12/01/2027",
    "mode": "CENT@UNI",
    "uni": "Politecnico di Torino"
