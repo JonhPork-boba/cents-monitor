@@ -1,5 +1,14 @@
 {
  "book": {
+  "12/01/2027|CENT@CASA|Politecnico di Milano": {
+   "city": "MILANO",
+   "date": "12/01/2027",
+   "mode": "CENT@CASA",
+   "reg_end": "06/01/2027",
+   "seats": "---",
+   "status": "POSTI ESAURITI",
+   "uni": "Politecnico di Milano"
+  },
   "12/01/2027|CENT@CASA|Sapienza Università di Roma": {
    "city": "ROMA",
    "date": "12/01/2027",
@@ -193,6 +202,12 @@
    "date": "09/06/2026",
    "mode": "CENT@UNI",
    "uni": "Universita' di Bologna - Rimini"
+  },
+  "12/01/2027|CENT@CASA|Politecnico di Milano": {
+   "city": "MILANO",
+   "date": "12/01/2027",
+   "mode": "CENT@CASA",
+   "uni": "Politecnico di Milano"
   },
   "12/01/2027|CENT@CASA|Sapienza Università di Roma": {
    "city": "ROMA",
