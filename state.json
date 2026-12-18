@@ -18,6 +18,15 @@
    "status": "POSTI ESAURITI",
    "uni": "Sapienza Università di Roma"
   },
+  "12/01/2027|CENT@CASA|Università degli studi di Brescia": {
+   "city": "BRESCIA",
+   "date": "12/01/2027",
+   "mode": "CENT@CASA",
+   "reg_end": "06/01/2027",
+   "seats": "---",
+   "status": "POSTI ESAURITI",
+   "uni": "Università degli studi di Brescia"
+  },
   "12/01/2027|CENT@UNI|Politecnico di Torino": {
    "city": "TASHKENT",
    "date": "12/01/2027",
@@ -38,7 +47,7 @@
   }
  },
  "fails": 0,
- "heartbeat": "2026-12-17",
+ "heartbeat": "2026-12-18",
  "last_ok": "2026-12-18",
  "plan": {
   "07/05/2026|CENT@CASA|Università degli studi di Siena": {
@@ -160,6 +169,12 @@
    "date": "12/01/2027",
    "mode": "CENT@CASA",
    "uni": "Sapienza Università di Roma"
+  },
+  "12/01/2027|CENT@CASA|Università degli studi di Brescia": {
+   "city": "BRESCIA",
+   "date": "12/01/2027",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Brescia"
   },
   "12/01/2027|CENT@UNI|Politecnico di Torino": {
    "city": "TORINO",
