@@ -35,65 +35,11 @@
    "seats": "---",
    "status": "POSTI ESAURITI",
    "uni": "Universita' Degli Studi di Trieste"
-  },
-  "17/12/2026|CENT@CASA|Politecnico di Milano": {
-   "city": "MILANO",
-   "date": "17/12/2026",
-   "mode": "CENT@CASA",
-   "reg_end": "11/12/2026",
-   "seats": "23",
-   "status": "ISCRIZIONI CONCLUSE",
-   "uni": "Politecnico di Milano"
-  },
-  "17/12/2026|CENT@CASA|Sapienza Università di Roma": {
-   "city": "ROMA",
-   "date": "17/12/2026",
-   "mode": "CENT@CASA",
-   "reg_end": "11/12/2026",
-   "seats": "9",
-   "status": "ISCRIZIONI CONCLUSE",
-   "uni": "Sapienza Università di Roma"
-  },
-  "17/12/2026|CENT@CASA|Università Ca' Foscari Venezia": {
-   "city": "VENEZIA",
-   "date": "17/12/2026",
-   "mode": "CENT@CASA",
-   "reg_end": "11/12/2026",
-   "seats": "1",
-   "status": "ISCRIZIONI CONCLUSE",
-   "uni": "Università Ca' Foscari Venezia"
-  },
-  "17/12/2026|CENT@CASA|Università degli studi di Padova": {
-   "city": "PADOVA",
-   "date": "17/12/2026",
-   "mode": "CENT@CASA",
-   "reg_end": "11/12/2026",
-   "seats": "0",
-   "status": "ISCRIZIONI CONCLUSE",
-   "uni": "Università degli studi di Padova"
-  },
-  "17/12/2026|CENT@UNI|Sapienza Universita' di Roma - Facolta' di Ingegneria (I3S) - Dipartimento di Scienze statistiche": {
-   "city": "ROMA",
-   "date": "17/12/2026",
-   "mode": "CENT@UNI",
-   "reg_end": "11/12/2026",
-   "seats": "0",
-   "status": "ISCRIZIONI CONCLUSE",
-   "uni": "Sapienza Universita' di Roma - Facolta' di Ingegneria (I3S) - Dipartimento di Scienze statistiche"
-  },
-  "17/12/2026|CENT@UNI|Universita' degli studi di Messina": {
-   "city": "MESSINA",
-   "date": "17/12/2026",
-   "mode": "CENT@UNI",
-   "reg_end": "11/12/2026",
-   "seats": "0",
-   "status": "ISCRIZIONI CONCLUSE",
-   "uni": "Universita' degli studi di Messina"
   }
  },
  "fails": 0,
  "heartbeat": "2026-12-17",
- "last_ok": "2026-12-17",
+ "last_ok": "2026-12-18",
  "plan": {
   "07/05/2026|CENT@CASA|Università degli studi di Siena": {
    "city": "SIENA",
