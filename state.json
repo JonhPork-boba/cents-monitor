@@ -18,6 +18,15 @@
    "status": "POSTI ESAURITI",
    "uni": "Sapienza Università di Roma"
   },
+  "12/01/2027|CENT@CASA|Università Ca' Foscari Venezia": {
+   "city": "VENEZIA",
+   "date": "12/01/2027",
+   "mode": "CENT@CASA",
+   "reg_end": "06/01/2027",
+   "seats": "---",
+   "status": "POSTI ESAURITI",
+   "uni": "Università Ca' Foscari Venezia"
+  },
   "12/01/2027|CENT@CASA|Università degli studi di Brescia": {
    "city": "BRESCIA",
    "date": "12/01/2027",
@@ -169,6 +178,12 @@
    "date": "12/01/2027",
    "mode": "CENT@CASA",
    "uni": "Sapienza Università di Roma"
+  },
+  "12/01/2027|CENT@CASA|Università Ca' Foscari Venezia": {
+   "city": "VENEZIA",
+   "date": "12/01/2027",
+   "mode": "CENT@CASA",
+   "uni": "Università Ca' Foscari Venezia"
   },
   "12/01/2027|CENT@CASA|Università degli studi di Brescia": {
    "city": "BRESCIA",
