@@ -53,6 +53,15 @@
    "seats": "---",
    "status": "POSTI ESAURITI",
    "uni": "Universita' Degli Studi di Trieste"
+  },
+  "12/01/2027|CENT@UNI|Università Degli Studi Di Napoli Federico II": {
+   "city": "NAPOLI",
+   "date": "12/01/2027",
+   "mode": "CENT@UNI",
+   "reg_end": "06/01/2027",
+   "seats": "---",
+   "status": "POSTI ESAURITI",
+   "uni": "Università Degli Studi Di Napoli Federico II"
   }
  },
  "fails": 0,
@@ -202,6 +211,12 @@
    "date": "12/01/2027",
    "mode": "CENT@UNI",
    "uni": "Universita' Degli Studi di Trieste"
+  },
+  "12/01/2027|CENT@UNI|Università Degli Studi Di Napoli Federico II": {
+   "city": "NAPOLI",
+   "date": "12/01/2027",
+   "mode": "CENT@UNI",
+   "uni": "Università Degli Studi Di Napoli Federico II"
   },
   "12/03/2026|CENT@CASA|Politecnico di Milano": {
    "city": "MILANO",
