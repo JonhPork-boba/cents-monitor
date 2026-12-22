@@ -36,6 +36,15 @@
    "status": "POSTI ESAURITI",
    "uni": "Università degli studi di Brescia"
   },
+  "12/01/2027|CENT@CASA|Università degli studi di Padova": {
+   "city": "PADOVA",
+   "date": "12/01/2027",
+   "mode": "CENT@CASA",
+   "reg_end": "06/01/2027",
+   "seats": "---",
+   "status": "POSTI ESAURITI",
+   "uni": "Università degli studi di Padova"
+  },
   "12/01/2027|CENT@UNI|Politecnico di Torino": {
    "city": "TASHKENT",
    "date": "12/01/2027",
@@ -199,6 +208,12 @@
    "date": "12/01/2027",
    "mode": "CENT@CASA",
    "uni": "Università degli studi di Brescia"
+  },
+  "12/01/2027|CENT@CASA|Università degli studi di Padova": {
+   "city": "PADOVA",
+   "date": "12/01/2027",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi di Padova"
   },
   "12/01/2027|CENT@UNI|Politecnico di Torino": {
    "city": "TORINO",
