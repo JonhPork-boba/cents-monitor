@@ -27,6 +27,15 @@
    "status": "POSTI ESAURITI",
    "uni": "Università Ca' Foscari Venezia"
   },
+  "12/01/2027|CENT@CASA|Università degli studi della Campania": {
+   "city": "CASERTA",
+   "date": "12/01/2027",
+   "mode": "CENT@CASA",
+   "reg_end": "06/01/2027",
+   "seats": "---",
+   "status": "POSTI ESAURITI",
+   "uni": "Università degli studi della Campania"
+  },
   "12/01/2027|CENT@CASA|Università degli studi di Brescia": {
    "city": "BRESCIA",
    "date": "12/01/2027",
@@ -202,6 +211,12 @@
    "date": "12/01/2027",
    "mode": "CENT@CASA",
    "uni": "Università Ca' Foscari Venezia"
+  },
+  "12/01/2027|CENT@CASA|Università degli studi della Campania": {
+   "city": "CASERTA",
+   "date": "12/01/2027",
+   "mode": "CENT@CASA",
+   "uni": "Università degli studi della Campania"
   },
   "12/01/2027|CENT@CASA|Università degli studi di Brescia": {
    "city": "BRESCIA",
